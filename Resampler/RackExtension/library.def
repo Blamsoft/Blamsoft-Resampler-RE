@@ -1,0 +1,6 @@
+LIBRARY Resampler64
+
+EXPORTS
+	JukeboxExport_InitializeDLL 	    @1
+	JukeboxExport_CreateNativeObject	@2
+	JukeboxExport_RenderRealtime		@3

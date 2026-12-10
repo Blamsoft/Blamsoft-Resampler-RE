@@ -1,0 +1,8 @@
+# Reason Studios RE SDK: download it separately, never commit it
+/SDK/
+/SDK*/
+/Intermediate*/
+*.dll
+*.dylib
+*.o
+*.obj

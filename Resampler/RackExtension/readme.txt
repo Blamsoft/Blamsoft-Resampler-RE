@@ -1,0 +1,1 @@
+Linker command line includes library.def
